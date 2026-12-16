@@ -1,5 +1,8 @@
 {
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "next dev --turbo",
     "build": "next build",
@@ -13,7 +16,7 @@
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.0",
-    "@next/mdx": "^14.2.15",
+    "@next/mdx": "^15.5.31",
     "@radix-ui/react-avatar": "^1.1.1",
     "@radix-ui/react-collapsible": "^1.1.1",
     "@radix-ui/react-dialog": "^1.1.2",
@@ -27,8 +30,8 @@
     "@types/bcryptjs": "^2.4.6",
     "@types/mdx": "^2.0.13",
     "@types/node": "^22.7.7",
-    "@types/react": "npm:types-react@19.0.0-rc.1",
-    "@types/react-dom": "npm:types-react-dom@19.0.0-rc.1",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
     "autoprefixer": "^10.4.20",
     "bcryptjs": "^2.4.3",
     "class-variance-authority": "^0.7.0",
@@ -40,15 +43,15 @@
     "firebase": "^10.14.1",
     "jose": "^5.9.4",
     "lucide-react": "^0.441.0",
-    "next": "15.0.0-canary.190",
+    "next": "15.5.31",
     "next-mdx-remote": "^5.0.0",
     "next-themes": "^0.3.0",
     "pg": "^8.13.0",
     "postcss": "^8.4.47",
     "postgres": "^3.4.4",
     "prismjs": "^1.29.0",
-    "react": "19.0.0-rc-cd22717c-20241013",
-    "react-dom": "19.0.0-rc-cd22717c-20241013",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "react-modal-video": "^2.0.2",
     "rehype-autolink-headings": "^7.1.0",
     "rehype-code-titles": "^1.2.0",
